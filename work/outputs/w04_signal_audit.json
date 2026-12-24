@@ -1,0 +1,286 @@
+{
+  "dev_stats": {
+    "decision_date": "2026-05-01",
+    "total_dim_clients": 104,
+    "history_eligible_clients": 34,
+    "active_outcome_clients": 28,
+    "final_rows": 12732,
+    "final_clients": 21,
+    "base_rate": 0.42805529374803647
+  },
+  "wf_stats": {
+    "decision_date": "2026-04-01",
+    "total_dim_clients": 104,
+    "history_eligible_clients": 33,
+    "active_outcome_clients": 27,
+    "final_rows": 14321,
+    "final_clients": 17,
+    "base_rate": 0.5070874938900914
+  },
+  "tables": {
+    "spike_last_vs_first": [
+      {
+        "signal": "click_ratio_last_vs_first",
+        "bucket": "0.5-0.8x (dip)",
+        "n": 2148,
+        "decline_rate": 0.3547,
+        "lift_vs_base": -0.0733
+      },
+      {
+        "signal": "click_ratio_last_vs_first",
+        "bucket": "0.8-1.25x (flat)",
+        "n": 3004,
+        "decline_rate": 0.3752,
+        "lift_vs_base": -0.0529
+      },
+      {
+        "signal": "click_ratio_last_vs_first",
+        "bucket": "1.25-2x (rise)",
+        "n": 2119,
+        "decline_rate": 0.4271,
+        "lift_vs_base": -0.001
+      },
+      {
+        "signal": "click_ratio_last_vs_first",
+        "bucket": "2-5x (surge)",
+        "n": 1390,
+        "decline_rate": 0.4439,
+        "lift_vs_base": 0.0158
+      },
+      {
+        "signal": "click_ratio_last_vs_first",
+        "bucket": "5x+ (extreme)",
+        "n": 3024,
+        "decline_rate": 0.5433,
+        "lift_vs_base": 0.1153
+      },
+      {
+        "signal": "click_ratio_last_vs_first",
+        "bucket": "<0.5x (drop)",
+        "n": 1047,
+        "decline_rate": 0.3782,
+        "lift_vs_base": -0.0498
+      }
+    ],
+    "momentum_last_vs_mid": [
+      {
+        "signal": "click_momentum_last_vs_mid",
+        "bucket": "0.6-0.8x (dip)",
+        "n": 1796,
+        "decline_rate": 0.3708,
+        "lift_vs_base": -0.0572
+      },
+      {
+        "signal": "click_momentum_last_vs_mid",
+        "bucket": "0.8-1.2x (steady)",
+        "n": 3608,
+        "decline_rate": 0.3678,
+        "lift_vs_base": -0.0603
+      },
+      {
+        "signal": "click_momentum_last_vs_mid",
+        "bucket": "1.2-2x (rising)",
+        "n": 2935,
+        "decline_rate": 0.4051,
+        "lift_vs_base": -0.0229
+      },
+      {
+        "signal": "click_momentum_last_vs_mid",
+        "bucket": "2x+ (spiking)",
+        "n": 2762,
+        "decline_rate": 0.5887,
+        "lift_vs_base": 0.1606
+      },
+      {
+        "signal": "click_momentum_last_vs_mid",
+        "bucket": "<0.6x (steep_dip)",
+        "n": 1631,
+        "decline_rate": 0.3936,
+        "lift_vs_base": -0.0344
+      }
+    ],
+    "position_band": [
+      {
+        "signal": "wavg_position_90d",
+        "bucket": "0-3 (top_3)",
+        "n": 1547,
+        "decline_rate": 0.4053,
+        "lift_vs_base": -0.0228
+      },
+      {
+        "signal": "wavg_position_90d",
+        "bucket": "10-20 (striking)",
+        "n": 1611,
+        "decline_rate": 0.3712,
+        "lift_vs_base": -0.0569
+      },
+      {
+        "signal": "wavg_position_90d",
+        "bucket": "20+ (deep)",
+        "n": 1331,
+        "decline_rate": 0.3629,
+        "lift_vs_base": -0.0652
+      },
+      {
+        "signal": "wavg_position_90d",
+        "bucket": "3-10 (page_1)",
+        "n": 8243,
+        "decline_rate": 0.454,
+        "lift_vs_base": 0.0259
+      }
+    ],
+    "content_age": [
+      {
+        "signal": "content_age_days",
+        "bucket": "0-30d (new)",
+        "n": 128,
+        "decline_rate": 0.2266,
+        "lift_vs_base": -0.2015
+      },
+      {
+        "signal": "content_age_days",
+        "bucket": "181-365d",
+        "n": 6579,
+        "decline_rate": 0.4764,
+        "lift_vs_base": 0.0483
+      },
+      {
+        "signal": "content_age_days",
+        "bucket": "31-90d",
+        "n": 2468,
+        "decline_rate": 0.3647,
+        "lift_vs_base": -0.0634
+      },
+      {
+        "signal": "content_age_days",
+        "bucket": "365d+",
+        "n": 1980,
+        "decline_rate": 0.3667,
+        "lift_vs_base": -0.0614
+      },
+      {
+        "signal": "content_age_days",
+        "bucket": "91-180d",
+        "n": 1577,
+        "decline_rate": 0.4192,
+        "lift_vs_base": -0.0089
+      }
+    ],
+    "ctr_band": [
+      {
+        "signal": "ctr_90d_pct",
+        "bucket": "0.5-1.5%",
+        "n": 4387,
+        "decline_rate": 0.375,
+        "lift_vs_base": -0.0531
+      },
+      {
+        "signal": "ctr_90d_pct",
+        "bucket": "1.5-3.5%",
+        "n": 357,
+        "decline_rate": 0.3669,
+        "lift_vs_base": -0.0611
+      },
+      {
+        "signal": "ctr_90d_pct",
+        "bucket": "3.5%+",
+        "n": 16,
+        "decline_rate": 0.25,
+        "lift_vs_base": -0.1781
+      },
+      {
+        "signal": "ctr_90d_pct",
+        "bucket": "<0.5%",
+        "n": 7972,
+        "decline_rate": 0.4604,
+        "lift_vs_base": 0.0323
+      }
+    ],
+    "word_count": [
+      {
+        "signal": "word_count (non-null)",
+        "bucket": "1000-2000",
+        "n": 434,
+        "decline_rate": 0.2949,
+        "lift_vs_base": -0.1331
+      },
+      {
+        "signal": "word_count (non-null)",
+        "bucket": "2000-3500",
+        "n": 9491,
+        "decline_rate": 0.4467,
+        "lift_vs_base": 0.0187
+      },
+      {
+        "signal": "word_count (non-null)",
+        "bucket": "3500+",
+        "n": 1312,
+        "decline_rate": 0.4123,
+        "lift_vs_base": -0.0157
+      },
+      {
+        "signal": "word_count (non-null)",
+        "bucket": "<1000",
+        "n": 50,
+        "decline_rate": 0.28,
+        "lift_vs_base": -0.1481
+      }
+    ],
+    "active_gsc_days": [
+      {
+        "signal": "active_gsc_days_90d",
+        "bucket": "1-30d",
+        "n": 278,
+        "decline_rate": 0.1978,
+        "lift_vs_base": -0.2302
+      },
+      {
+        "signal": "active_gsc_days_90d",
+        "bucket": "31-60d",
+        "n": 1446,
+        "decline_rate": 0.37,
+        "lift_vs_base": -0.0581
+      },
+      {
+        "signal": "active_gsc_days_90d",
+        "bucket": "61-85d",
+        "n": 977,
+        "decline_rate": 0.3971,
+        "lift_vs_base": -0.0309
+      },
+      {
+        "signal": "active_gsc_days_90d",
+        "bucket": "86-90d",
+        "n": 10031,
+        "decline_rate": 0.4458,
+        "lift_vs_base": 0.0178
+      }
+    ]
+  },
+  "spearman": {
+    "log_impressions_90d": 0.0002,
+    "log_clicks_90d": -0.0056,
+    "log_impressions_last30": 0.0242,
+    "log_clicks_last30": 0.0513,
+    "ctr_90d_pct": -0.0168,
+    "ctr_last30_pct": 0.0327,
+    "ctr_delta_pp": 0.126,
+    "wavg_position_90d": -0.0074,
+    "wavg_position_last30": -0.0243,
+    "pos_delta_last_vs_mid": -0.0494,
+    "imp_momentum_last_vs_mid": 0.0128,
+    "imp_momentum_last_vs_first": 0.0391,
+    "click_momentum_last_vs_mid": 0.1253,
+    "click_momentum_last_vs_first": 0.1074,
+    "click_ratio_last_to_avg": 0.1225,
+    "active_gsc_days_90d": 0.0784,
+    "active_click_days_90d": -0.0458,
+    "content_age_days": 0.0902,
+    "has_word_count": 0.0458,
+    "word_count_filled": -0.0033,
+    "has_keyword_data": -0.0035,
+    "log_search_volume": 0.0571,
+    "competition_filled": 0.0808,
+    "cpc_filled": 0.055
+  }
+}

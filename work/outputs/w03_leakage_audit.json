@@ -1,0 +1,9 @@
+{
+  "decision_date": "2026-05-01",
+  "rows": 12732,
+  "clients": 21,
+  "base_rate": 0.42805529374803647,
+  "feature_count": 35,
+  "clean_gkf5_roc_auc_mean": 0.6002716398206809,
+  "leaky_gkf5_roc_auc_mean": 0.999477467237532
+}

@@ -1,0 +1,46 @@
+{
+  "action_counts": [
+    {
+      "playbook_action": "refresh_and_review_ctr",
+      "pages": 4850,
+      "observed_decline_rate": 0.38948453608247424,
+      "median_rf_score": 0.4025777343455099
+    },
+    {
+      "playbook_action": "monitor_only",
+      "pages": 4227,
+      "observed_decline_rate": 0.3456352022711143,
+      "median_rf_score": 0.3777967823850527
+    },
+    {
+      "playbook_action": "review_before_revert",
+      "pages": 1916,
+      "observed_decline_rate": 0.7092901878914405,
+      "median_rf_score": 0.3846536987807069
+    },
+    {
+      "playbook_action": "verify_tracking_before_edit",
+      "pages": 1313,
+      "observed_decline_rate": 0.4006092916984006,
+      "median_rf_score": 0.41515675329530594
+    },
+    {
+      "playbook_action": "investigate_quiet_risk",
+      "pages": 426,
+      "observed_decline_rate": 0.5046948356807511,
+      "median_rf_score": 0.49518484832519183
+    }
+  ],
+  "psi_apr_to_may": {
+    "ctr_delta_pp": 0.1086,
+    "imp_momentum_last_vs_mid": 0.1895,
+    "click_momentum_last_vs_mid": 0.1362,
+    "active_click_days_90d": 0.1515,
+    "log_impressions_last30": 0.0879
+  },
+  "base_rate_shift_apr_to_may": 0.079,
+  "figures": [
+    "work/figures/precision_at_k.svg",
+    "work/figures/feature_importance.svg"
+  ]
+}
